@@ -9,7 +9,7 @@
     "last_update": "2026-12-16",
     "version": "v1.0.56",
     "category": "Utilities & Tools",
-    "checksum": ""
+    "checksum": "972bc5e5a08b28c6e436eee83c9d4392f63161f4afe57f43432056e5fdcaaa2f"
   },
   {
     "name": "kstuff-ng",
@@ -99,7 +99,7 @@
     "last_update": "2026-12-13",
     "version": "v1.10",
     "category": "Utilities & Tools",
-    "checksum": ""
+    "checksum": "7ca88ac3bb30e45476188df820c33b652bb245baf06f8c910ea5a714c26e131b"
   },
   {
     "name": "ps5-dump-forge",
@@ -193,7 +193,7 @@
     "icon_key": "450a56e0558f8df054e4b51487e370a87e88e139b354d435c64bb4eeaf593346"
   },
   {
-    "name": "Disk Space Analyzer",
+    "name": "ps5-disk-space-analyzer",
     "filename": "ps5-disk-space-analyzer_v1.6.2.elf",
     "url": "https://github.com/ROMATA777/ps5-payloads-mirror777/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.6.2.elf",
     "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
