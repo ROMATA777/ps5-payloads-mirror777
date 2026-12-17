@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "ps5-tools",
+      "name": "PS5-Tools",
+      "filename": "ps5-tools_v1.0.56.elf",
+      "url": "https://github.com/ROMATA777/ps5-payloads-mirror777/releases/download/payloads-mirror/ps5-tools_v1.0.56.elf",
+      "source": "https://github.com/maxjivi05/PS5-Tools/releases",
+      "source_direct": "https://github.com/maxjivi05/PS5-Tools/releases/download/v1.0.56/ps5-tools.elf",
+      "description": "PS5-Tools payload for PlayStation 5.",
+      "last_update": "2026-12-17",
+      "version": "v1.0.56",
+      "category": "Utilities & Tools",
+      "checksum": ""
+    },
+    {
       "id": "kstuff-ng",
       "name": "kstuff-ng",
       "filename": "kstuff-ng_v1.05.elf",
@@ -85,6 +98,19 @@
       "category": "System & Jailbreak",
       "checksum": "599f722ddceb07c9d7f926d9676f3bbddb8846c17adf51969d36e97f2cce8705",
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
+    },
+    {
+      "id": "nexhen",
+      "name": "nexHEN",
+      "filename": "nexhen_v1.10.elf",
+      "url": "https://github.com/ROMATA777/ps5-payloads-mirror777/releases/download/payloads-mirror/nexhen_v1.10.elf",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.10/nexHEN-PS5.elf",
+      "description": "A homebrew enabler for PS4 and PS5 with a native toolbox, plugins, payloads and system tools.",
+      "last_update": "2026-12-13",
+      "version": "v1.10",
+      "category": "Utilities & Tools",
+      "checksum": ""
     },
     {
       "id": "ps5-dump-forge",
