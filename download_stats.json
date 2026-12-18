@@ -1030,5 +1030,21 @@
   "PrefBar_v0.3.1.elf": {
     "download_count": 10809,
     "deleted_at": "2026-12-16"
+  },
+  "garlic-savemgr_v2.0.4.elf": {
+    "download_count": 3,
+    "deleted_at": "2026-12-18"
+  },
+  "onionHEN_v1.0.0-beta8.elf": {
+    "download_count": 2,
+    "deleted_at": "2026-12-18"
+  },
+  "ps5-tools_v1.0.56.elf": {
+    "download_count": 2,
+    "deleted_at": "2026-12-18"
+  },
+  "ps5upload_v13.1.38.elf": {
+    "download_count": 2,
+    "deleted_at": "2026-12-18"
   }
 }
