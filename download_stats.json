@@ -1158,5 +1158,25 @@
   "zftpd_v1.7.1.elf": {
     "download_count": 1,
     "deleted_at": "2026-12-25"
+  },
+  "ps5-tools_v1.3.0.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-26"
+  },
+  "ps5debug-NG_1.3.3.elf": {
+    "download_count": 4,
+    "deleted_at": "2026-12-26"
+  },
+  "ps5upload_v14.0.2.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-26"
+  },
+  "PSWloader_v1.4.12.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-26"
+  },
+  "zftpd_1.7.2.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-26"
   }
 }
